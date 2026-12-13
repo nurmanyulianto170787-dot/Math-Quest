@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* Default theme: Sunlit Meadow */
+    --accent-primary: #0d9488;
+    --accent-primary-hover: #0f766e;
+    --accent-soft: #ccfbf1;
+    --accent-text: #0f766e;
+    --accent-secondary: #f59e0b;
+    --surface-tint: #f8fafc;
+  }
+
+  [data-theme="ocean"] {
+    --accent-primary: #0284c7;
+    --accent-primary-hover: #0369a1;
+    --accent-soft: #e0f2fe;
+    --accent-text: #0369a1;
+    --accent-secondary: #f97316;
+    --surface-tint: #f0f9ff;
+  }
+
+  [data-theme="starlight"] {
+    --accent-primary: #4f46e5;
+    --accent-primary-hover: #4338ca;
+    --accent-soft: #e0e7ff;
+    --accent-text: #4338ca;
+    --accent-secondary: #eab308;
+    --surface-tint: #f5f3ff;
+  }
+
+  [data-theme="forest"] {
+    --accent-primary: #16a34a;
+    --accent-primary-hover: #15803d;
+    --accent-soft: #dcfce7;
+    --accent-text: #15803d;
+    --accent-secondary: #d97706;
+    --surface-tint: #f0fdf4;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-math {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.theme-bg-primary {
+  background-color: var(--accent-primary);
+}
+
+.theme-bg-primary:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+.theme-text-primary {
+  color: var(--accent-primary);
+}
+
+.theme-border-primary {
+  border-color: var(--accent-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

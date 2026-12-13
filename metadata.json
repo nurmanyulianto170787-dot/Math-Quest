@@ -1,0 +1,8 @@
+{
+  "name": "MathQuest Adventure",
+  "description": "Bilingual Cambridge Primary math adventure game (Grades 3-6) with offline practice, voice narration, multiplayer battles, rewards, and printable parent progress reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
